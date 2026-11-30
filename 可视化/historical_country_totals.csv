@@ -1,0 +1,243 @@
+﻿country_ne,country_code_ne,event_count
+Indonesia,IDN,527
+Papua New Guinea,PNG,462
+Chile,CHL,406
+China,CHN,347
+Argentina,ARG,233
+United States of America,USA,228
+Peru,PER,226
+Japan,JPN,198
+Mexico,MEX,189
+Philippines,PHL,177
+Iran,IRN,166
+Afghanistan,AFG,157
+Russia,RUS,134
+Turkey,TUR,89
+Pakistan,PAK,87
+Myanmar,MMR,82
+New Zealand,NZL,78
+Bolivia,BOL,67
+Ecuador,ECU,66
+Colombia,COL,61
+Guatemala,GTM,50
+India,IND,41
+Solomon Islands,SLB,41
+Taiwan,TWN,41
+Greece,GRC,38
+Tajikistan,TJK,34
+Vanuatu,VUT,34
+Italy,ITA,33
+Costa Rica,CRI,32
+Nicaragua,NIC,25
+Brazil,BRA,25
+Kyrgyzstan,KGZ,25
+Nepal,NPL,24
+Venezuela,VEN,21
+Ethiopia,ETH,18
+Democratic Republic of the Congo,COD,18
+Canada,CAN,18
+Iceland,ISL,17
+United Republic of Tanzania,TZA,17
+Panama,PAN,17
+Australia,AUS,16
+Mongolia,MNG,13
+Romania,ROU,13
+Algeria,DZA,10
+Uzbekistan,UZB,10
+El Salvador,SLV,10
+Georgia,GEO,9
+Kazakhstan,KAZ,9
+South Africa,ZAF,8
+Bosnia and Herzegovina,BIH,7
+Dominican Republic,DOM,7
+Haiti,HTI,7
+Malawi,MWI,6
+Bhutan,BTN,6
+South Sudan,SDS,6
+Turkmenistan,TKM,5
+Republic of Serbia,SRB,4
+Zambia,ZMB,4
+Mozambique,MOZ,4
+Albania,ALB,4
+Bangladesh,BGD,4
+Egypt,EGY,4
+Iraq,IRQ,3
+Thailand,THA,3
+Morocco,MAR,3
+Uganda,UGA,3
+Malaysia,MYS,3
+Madagascar,MDG,3
+Djibouti,DJI,3
+Laos,LAO,3
+Azerbaijan,AZE,3
+Armenia,ARM,2
+Bulgaria,BGR,2
+Croatia,HRV,2
+Honduras,HND,2
+Eritrea,ERI,2
+Fiji,FJI,2
+Jamaica,JAM,2
+Spain,ESP,2
+North Macedonia,MKD,2
+Antarctica,ATA,1
+France,FRA,1
+Syria,SYR,1
+Poland,POL,1
+East Timor,TLS,1
+Guam,GUM,1
+Vietnam,VNM,1
+Puerto Rico,PRI,1
+Northern Mariana Islands,MNP,1
+Kosovo,KOS,1
+Greenland,GRL,1
+Cyprus,CYP,1
+Belgium,BEL,1
+Guinea,GIN,1
+Gabon,GAB,1
+Slovenia,SVN,1
+Montenegro,MNE,1
+Paraguay,PRY,1
+Saudi Arabia,SAU,1
+Yemen,YEM,1
+Sudan,SDN,1
+Switzerland,CHE,0
+Tunisia,TUN,0
+Trinidad and Tobago,TTO,0
+Tonga,TON,0
+Togo,TGO,0
+eSwatini,SWZ,0
+Sweden,SWE,0
+Marshall Islands,MHL,0
+American Samoa,ASM,0
+Uruguay,URY,0
+Vatican,VAT,0
+Federated States of Micronesia,FSM,0
+United States Virgin Islands,VIR,0
+Mali,MLI,0
+Malta,MLT,0
+Mauritania,MRT,0
+Mauritius,MUS,0
+Monaco,MCO,0
+Moldova,MDA,0
+Curaçao,CUW,0
+Western Sahara,SAH,0
+Nauru,NRU,0
+Namibia,NAM,0
+Niger,NER,0
+Nigeria,NGA,0
+Niue,NIU,0
+Cook Islands,COK,0
+Netherlands,NLD,0
+Aruba,ABW,0
+Oman,OMN,0
+Palau,PLW,0
+Norway,NOR,0
+North Korea,PRK,0
+Somaliland,SOL,0
+Suriname,SUR,0
+São Tomé and Principe,STP,0
+Senegal,SEN,0
+Saint Kitts and Nevis,KNA,0
+Saint Lucia,LCA,0
+Saint Vincent and the Grenadines,VCT,0
+Samoa,WSM,0
+San Marino,SMR,0
+Rwanda,RWA,0
+Qatar,QAT,0
+Portugal,PRT,0
+Sri Lanka,LKA,0
+Somalia,SOM,0
+South Korea,KOR,0
+Seychelles,SYC,0
+Slovakia,SVK,0
+Singapore,SGP,0
+Sierra Leone,SLE,0
+Zimbabwe,ZWE,0
+South Georgia and the Islands,SGS,0
+British Indian Ocean Territory,IOT,0
+Pitcairn Islands,PCN,0
+Saint Helena,SHN,0
+Falkland Islands,FLK,0
+Cayman Islands,CYM,0
+Bermuda,BMU,0
+Anguilla,AIA,0
+Ukraine,UKR,0
+United Arab Emirates,ARE,0
+United Kingdom,GBR,0
+Isle of Man,IMN,0
+Guernsey,GGY,0
+Jersey,JEY,0
+Montserrat,MSR,0
+Turks and Caicos Islands,TCA,0
+British Virgin Islands,VGB,0
+Palestine,PSX,0
+Ireland,IRL,0
+Jordan,JOR,0
+Kenya,KEN,0
+Israel,ISR,0
+Kuwait,KWT,0
+Latvia,LVA,0
+Equatorial Guinea,GNQ,0
+Estonia,EST,0
+Saint Barthelemy,BLM,0
+French Polynesia,PYF,0
+New Caledonia,NCL,0
+French Southern and Antarctic Lands,ATF,0
+Aland,ALD,0
+Finland,FIN,0
+Saint Martin,MAF,0
+Wallis and Futuna,WLF,0
+Hungary,HUN,0
+Guyana,GUY,0
+Germany,DEU,0
+Ghana,GHA,0
+Gambia,GMB,0
+Saint Pierre and Miquelon,SPM,0
+Guinea-Bissau,GNB,0
+Grenada,GRD,0
+Lesotho,LSO,0
+Lebanon,LBN,0
+Liberia,LBR,0
+Libya,LBY,0
+Lithuania,LTU,0
+Liechtenstein,LIE,0
+Luxembourg,LUX,0
+Maldives,MDV,0
+Kiribati,KIR,0
+Republic of the Congo,COG,0
+Comoros,COM,0
+Czechia,CZE,0
+Northern Cyprus,CYN,0
+Dominica,DMA,0
+Brunei,BRN,0
+Burkina Faso,BFA,0
+Burundi,BDI,0
+Cambodia,KHM,0
+Cameroon,CMR,0
+Chad,TCD,0
+Central African Republic,CAF,0
+Cabo Verde,CPV,0
+Macao S.A.R,MAC,0
+Hong Kong S.A.R.,HKG,0
+Denmark,DNK,0
+Faroe Islands,FRO,0
+Ivory Coast,CIV,0
+Cuba,CUB,0
+Belize,BLZ,0
+Benin,BEN,0
+Austria,AUT,0
+The Bahamas,BHS,0
+Barbados,BRB,0
+Bahrain,BHR,0
+Belarus,BLR,0
+Botswana,BWA,0
+Indian Ocean Territories,IOA,0
+Heard Island and McDonald Islands,HMD,0
+Angola,AGO,0
+Antigua and Barbuda,ATG,0
+Norfolk Island,NFK,0
+Ashmore and Cartier Islands,ATC,0
+Andorra,AND,0
+Siachen Glacier,KAS,0
+Sint Maarten,SXM,0
+Tuvalu,TUV,0

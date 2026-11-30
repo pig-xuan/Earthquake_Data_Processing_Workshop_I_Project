@@ -1,0 +1,13 @@
+﻿source_row,Date,event_time,Latitude,Longitude,Magnitude,Depth,year,province,province_match_status,country_ne,country_code_ne,country_match_status,difference_type
+145,05/04/1965,1965-05-04 08:34:43+00:00,41.801,79.414,6.2,10.0,1965,Xinjiang Uyghur Autonomous Region,matched,Kyrgyzstan,KGZ,matched,in_geoBoundaries_only_other_NE_country
+530,09/26/1966,1966-09-26 05:10:57+00:00,27.419,92.576,5.9,14.4,1966,Tibet Autonomous Region,matched,India,IND,matched,in_geoBoundaries_only_other_NE_country
+639,03/14/1967,1967-03-14 06:58:05+00:00,28.463,94.248,5.7,16.9,1967,Tibet Autonomous Region,matched,India,IND,matched,in_geoBoundaries_only_other_NE_country
+3200,08/11/1974,1974-08-11 20:05:30+00:00,39.471,73.652,5.8,33.0,1974,Xinjiang Uyghur Autonomous Region,matched,Kyrgyzstan,KGZ,matched,in_geoBoundaries_only_other_NE_country
+3201,08/11/1974,1974-08-11 21:21:34+00:00,39.469,73.629,6.1,9.0,1974,Xinjiang Uyghur Autonomous Region,matched,Kyrgyzstan,KGZ,matched,in_geoBoundaries_only_other_NE_country
+3358,01/19/1975,1975-01-19 08:02:02+00:00,32.455,78.43,6.8,33.0,1975,,unmatched,China,CHN,matched,in_NE_China_scope_only_no_province
+3564,07/29/1975,1975-07-29 02:40:58+00:00,32.555,78.457,5.5,51.0,1975,,unmatched,China,CHN,matched,in_NE_China_scope_only_no_province
+4772,04/08/1978,1978-04-08 10:26:09+00:00,22.728,121.123,5.7,25.0,1978,Taiwan Province,matched,,,unmatched,in_geoBoundaries_only_NE_unmatched
+12328,02/17/1995,1995-02-17 02:44:25+00:00,27.635,92.371,5.5,39.3,1995,Tibet Autonomous Region,matched,India,IND,matched,in_geoBoundaries_only_other_NE_country
+16551,12/01/2003,2003-12-01 01:38:32+00:00,42.905,80.515,6.0,10.0,2003,Xinjiang Uyghur Autonomous Region,matched,Kazakhstan,KAZ,matched,in_geoBoundaries_only_other_NE_country
+17426,06/01/2005,2005-06-01 20:06:41+00:00,28.881,94.626,5.8,25.8,2005,Tibet Autonomous Region,matched,India,IND,matched,in_geoBoundaries_only_other_NE_country
+19202,10/05/2008,2008-10-05 15:52:49+00:00,39.533,73.824,6.7,27.4,2008,Xinjiang Uyghur Autonomous Region,matched,Kyrgyzstan,KGZ,matched,in_geoBoundaries_only_other_NE_country

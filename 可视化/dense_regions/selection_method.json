@@ -1,0 +1,19 @@
+{
+  "quantile": 0.9,
+  "threshold": 194.20000000000027,
+  "selected_grids": 4,
+  "retained_region_ids": [
+    1,
+    6,
+    11,
+    16
+  ],
+  "nonempty_grids": 317,
+  "grid_origin": [
+    -180,
+    -90
+  ],
+  "grid_degrees": 10,
+  "interval": "left-inclusive right-exclusive; North Pole included in final bin",
+  "note": "Approximate geographic labels, not national assignments; original IDs 1, 6, 11, 16 only."
+}

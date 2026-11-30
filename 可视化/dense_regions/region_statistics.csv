@@ -1,0 +1,5 @@
+﻿region_id,region_name,bounds,longitude_min,latitude_min,event_count,shallow,intermediate,deep,median_depth_km,image
+1,Vanuatu and nearby waters,160°E–170°E / 20°S–10°S,160,-20,1307,977,326,4,33.0,01_Vanuatu and nearby waters_3D.png
+6,Northeast Japan and Hokkaido,140°E–150°E / 40°N–50°N,140,40,727,604,87,36,36.9,06_Northeast Japan and Hokkaido_3D.png
+11,Taiwan and southwestern Ryukyu,120°E–130°E / 20°N–30°N,120,20,451,380,71,0,33.0,11_Taiwan and southwestern Ryukyu_3D.png
+16,Central and northern Philippines,120°E–130°E / 10°N–20°N,120,10,377,332,45,0,33.0,16_Central and northern Philippines_3D.png

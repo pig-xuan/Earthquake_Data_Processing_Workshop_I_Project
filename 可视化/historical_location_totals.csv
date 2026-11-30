@@ -1,0 +1,286 @@
+﻿location_type,location_label,event_count
+eez_single,Indonesia EEZ,2477
+eez_single,Japan EEZ,1524
+eez_single,United States EEZ,1265
+eez_single,Tonga EEZ,1177
+eez_single,Papua New Guinea EEZ,1081
+eez_single,New Zealand EEZ,922
+eez_single,Vanuatu EEZ,901
+sea_area,South Pacific Ocean,855
+eez_single,Russia EEZ,779
+eez_single,Fiji EEZ,778
+eez_single,Solomon Islands EEZ,738
+eez_single,Philippines EEZ,650
+land_country,Indonesia,527
+eez_multiple,Argentina / United Kingdom EEZ (overlap),489
+land_country,Papua New Guinea,462
+sea_area,Indian Ocean,461
+eez_single,Chile EEZ,448
+land_country,Chile,406
+eez_multiple,Japan / Russia EEZ (overlap),360
+land_country,China,347
+sea_area,South Atlantic Ocean,329
+eez_single,Mexico EEZ,287
+sea_area,North Atlantic Ocean,243
+land_country,Argentina,233
+land_country,United States of America,228
+sea_area,Southern Ocean,227
+land_country,Peru,226
+land_country,Japan,198
+eez_single,India EEZ,190
+eez_single,France EEZ,189
+land_country,Mexico,189
+land_country,Philippines,177
+land_country,Iran,166
+eez_multiple,China / Taiwan EEZ (overlap),162
+land_country,Afghanistan,157
+eez_single,Peru EEZ,152
+eez_multiple,France / Vanuatu EEZ (overlap),146
+land_country,Russia,134
+eez_single,Greece EEZ,112
+eez_single,Panama EEZ,109
+land_country,Turkey,89
+sea_area,North Pacific Ocean,87
+land_country,Pakistan,87
+eez_single,Micronesia EEZ,85
+eez_single,Nicaragua EEZ,84
+land_country,Myanmar,82
+eez_single,Australia EEZ,81
+land_country,New Zealand,78
+eez_single,Canada EEZ,74
+eez_single,Guatemala EEZ,70
+land_country,Bolivia,67
+land_country,Ecuador,66
+eez_single,Colombia EEZ,62
+land_country,Colombia,61
+eez_single,El Salvador EEZ,54
+eez_single,Brazil EEZ,51
+land_country,Guatemala,50
+eez_single,Costa Rica EEZ,41
+land_country,India,41
+land_country,Solomon Islands,41
+land_country,Taiwan,41
+eez_single,Norway EEZ,40
+eez_single,Yemen EEZ,39
+land_country,Greece,38
+eez_single,Ecuador EEZ,37
+eez_single,United Kingdom EEZ,37
+land_country,Tajikistan,34
+land_country,Vanuatu,34
+land_country,Italy,33
+eez_single,Republic of Mauritius EEZ,33
+land_country,Costa Rica,32
+land_country,Brazil,25
+land_country,Kyrgyzstan,25
+land_country,Nicaragua,25
+land_country,Nepal,24
+sea_area,Arctic Ocean,23
+eez_single,Portugal EEZ,23
+sea_area,Arabian Sea,22
+eez_single,South Africa EEZ,22
+eez_single,Turkey EEZ,21
+land_country,Venezuela,21
+land_country,Canada,18
+land_country,Democratic Republic of the Congo,18
+land_country,Ethiopia,18
+eez_single,Dominican Republic EEZ,17
+eez_single,Honduras EEZ,17
+land_country,Iceland,17
+land_country,Panama,17
+eez_single,Trinidad and Tobago EEZ,17
+land_country,United Republic of Tanzania,17
+land_country,Australia,16
+eez_single,Antigua and Barbuda EEZ,15
+eez_multiple,China / Japan / Taiwan EEZ (overlap),15
+eez_single,Denmark EEZ,15
+eez_single,Samoa EEZ,15
+eez_single,Kiribati EEZ,13
+land_country,Mongolia,13
+land_country,Romania,13
+land_refined_10m,Indonesia,12
+eez_single,Myanmar EEZ,12
+eez_single,Italy EEZ,11
+land_country,Algeria,10
+land_country,El Salvador,10
+land_country,Uzbekistan,10
+eez_single,Argentina EEZ,9
+land_country,Georgia,9
+land_country,Kazakhstan,9
+eez_single,Algeria EEZ,8
+eez_single,East Timor EEZ,8
+land_country,South Africa,8
+eez_single,Venezuela EEZ,8
+land_country,Bosnia and Herzegovina,7
+eez_single,China EEZ,7
+land_country,Dominican Republic,7
+land_country,Haiti,7
+land_refined_10m,Papua New Guinea,7
+eez_single,Azerbaijan EEZ,6
+land_country,Bhutan,6
+eez_single,Cuba EEZ,6
+eez_single,Djibouti EEZ,6
+land_country,Malawi,6
+land_country,South Sudan,6
+eez_single,Cyprus EEZ,5
+eez_single,Dominica EEZ,5
+eez_single,Federal Republic of Somalia EEZ,5
+sea_area,Norwegian Sea,5
+eez_single,Palau EEZ,5
+land_refined_10m,Solomon Islands,5
+land_country,Turkmenistan,5
+land_refined_10m,United States of America,5
+land_country,Albania,4
+land_country,Bangladesh,4
+eez_single,Barbados EEZ,4
+land_refined_10m,Chile,4
+land_country,Egypt,4
+eez_single,Iceland EEZ,4
+eez_single,Iran EEZ,4
+land_refined_10m,Japan,4
+eez_multiple,Japan / South Korea EEZ (overlap),4
+land_country,Mozambique,4
+eez_single,Mozambique EEZ,4
+eez_single,North Korea EEZ,4
+land_country,Republic of Serbia,4
+land_country,Zambia,4
+land_country,Azerbaijan,3
+land_country,Djibouti,3
+eez_single,Egypt EEZ,3
+land_country,Iraq,3
+land_country,Laos,3
+land_country,Madagascar,3
+land_country,Malaysia,3
+land_country,Morocco,3
+eez_single,Pakistan EEZ,3
+land_refined_10m,Philippines,3
+eez_single,Saudi Arabia EEZ,3
+land_country,Thailand,3
+land_country,Uganda,3
+land_country,Armenia,2
+land_country,Bulgaria,2
+eez_single,Cape Verde EEZ,2
+land_refined_10m,Costa Rica,2
+land_country,Croatia,2
+land_refined_10m,Ecuador,2
+land_country,Eritrea,2
+eez_single,Eritrea EEZ,2
+land_country,Fiji,2
+land_country,Honduras,2
+land_country,Jamaica,2
+eez_single,Libya EEZ,2
+eez_single,Maldives EEZ,2
+eez_single,Montenegro EEZ,2
+eez_single,Morocco EEZ,2
+land_country,North Macedonia,2
+eez_single,Oman EEZ,2
+land_refined_10m,Peru,2
+sea_area,Philippine Sea,2
+land_country,Spain,2
+eez_single,Sudan EEZ,2
+land_refined_10m,Venezuela,2
+eez_single,Albania EEZ,1
+land_country,Antarctica,1
+land_refined_10m,Antigua and Barbuda,1
+land_refined_10m,Bangladesh,1
+sea_area,Bay of Bengal,1
+land_country,Belgium,1
+eez_multiple,Belize / Honduras EEZ (overlap),1
+boundary_review,"Boundary review (-0.149, 120.033)",1
+boundary_review,"Boundary review (-0.161, 121.564)",1
+boundary_review,"Boundary review (-0.656, 127.387)",1
+boundary_review,"Boundary review (-1.180, 129.675)",1
+boundary_review,"Boundary review (-1.798, 134.189)",1
+boundary_review,"Boundary review (-10.204, 161.395)",1
+boundary_review,"Boundary review (-10.425, 161.494)",1
+boundary_review,"Boundary review (-13.396, 166.692)",1
+boundary_review,"Boundary review (-14.920, 166.772)",1
+boundary_review,"Boundary review (-15.582, 167.113)",1
+boundary_review,"Boundary review (-15.958, -173.785)",1
+boundary_review,"Boundary review (-16.022, 167.399)",1
+boundary_review,"Boundary review (-16.351, 168.119)",1
+boundary_review,"Boundary review (-18.734, 169.251)",1
+boundary_review,"Boundary review (-2.889, 128.155)",1
+boundary_review,"Boundary review (-3.309, 130.790)",1
+boundary_review,"Boundary review (-3.315, 130.766)",1
+boundary_review,"Boundary review (-3.615, 123.160)",1
+boundary_review,"Boundary review (-3.792, 144.396)",1
+boundary_review,"Boundary review (-45.277, 166.927)",1
+boundary_review,"Boundary review (-45.325, 167.041)",1
+boundary_review,"Boundary review (-45.383, 167.086)",1
+boundary_review,"Boundary review (-5.495, 147.867)",1
+boundary_review,"Boundary review (-5.506, 149.597)",1
+boundary_review,"Boundary review (-5.516, 149.432)",1
+boundary_review,"Boundary review (-5.576, 148.331)",1
+boundary_review,"Boundary review (-52.028, -74.070)",1
+boundary_review,"Boundary review (-6.142, 149.005)",1
+boundary_review,"Boundary review (-6.673, 105.576)",1
+boundary_review,"Boundary review (-6.807, 108.988)",1
+boundary_review,"Boundary review (-7.025, 156.765)",1
+boundary_review,"Boundary review (-7.526, 127.474)",1
+boundary_review,"Boundary review (-7.604, 127.342)",1
+boundary_review,"Boundary review (-9.444, 159.604)",1
+boundary_review,"Boundary review (0.403, -80.047)",1
+boundary_review,"Boundary review (11.760, 121.899)",1
+boundary_review,"Boundary review (12.288, 121.094)",1
+boundary_review,"Boundary review (13.385, 120.386)",1
+boundary_review,"Boundary review (13.775, 120.657)",1
+boundary_review,"Boundary review (14.590, -92.287)",1
+boundary_review,"Boundary review (22.662, 121.505)",1
+boundary_review,"Boundary review (22.728, 121.123)",1
+boundary_review,"Boundary review (23.764, 121.560)",1
+boundary_review,"Boundary review (23.861, 121.594)",1
+boundary_review,"Boundary review (23.902, 121.598)",1
+boundary_review,"Boundary review (27.643, 33.815)",1
+boundary_review,"Boundary review (34.220, 139.167)",1
+boundary_review,"Boundary review (34.221, 139.131)",1
+boundary_review,"Boundary review (4.956, 118.308)",1
+boundary_review,"Boundary review (42.946, 144.866)",1
+boundary_review,"Boundary review (5.575, 125.406)",1
+boundary_review,"Boundary review (51.798, -176.141)",1
+boundary_review,"Boundary review (56.896, -153.601)",1
+boundary_review,"Boundary review (6.303, 125.650)",1
+boundary_review,"Boundary review (6.802, 123.970)",1
+boundary_review,"Boundary review (7.381, 123.384)",1
+eez_multiple,Colombia / Ecuador EEZ (overlap),1
+eez_single,Croatia EEZ,1
+land_country,Cyprus,1
+land_refined_10m,Cyprus,1
+land_country,East Timor,1
+eez_multiple,Ecuador / Peru EEZ (overlap),1
+land_country,France,1
+land_country,Gabon,1
+eez_single,Georgia EEZ,1
+land_refined_10m,Greece,1
+land_country,Greenland,1
+eez_single,Grenada EEZ,1
+land_country,Guam,1
+land_refined_10m,Guatemala,1
+land_country,Guinea,1
+sea_area,Gulf of Mexico,1
+land_refined_10m,India,1
+land_refined_10m,Italy,1
+eez_single,Kenya EEZ,1
+land_country,Kosovo,1
+eez_single,Marshall Islands EEZ,1
+land_country,Montenegro,1
+land_refined_10m,Myanmar,1
+land_refined_10m,New Zealand,1
+land_refined_10m,Nicaragua,1
+land_country,Northern Mariana Islands,1
+land_country,Paraguay,1
+land_country,Poland,1
+land_country,Puerto Rico,1
+land_refined_10m,Russia,1
+eez_single,Saint Kitts and Nevis EEZ,1
+land_country,Saudi Arabia,1
+sea_area,Sea of Okhotsk,1
+land_country,Slovenia,1
+eez_single,South Korea EEZ,1
+eez_single,Spain EEZ,1
+eez_single,Sri Lanka EEZ,1
+land_country,Sudan,1
+land_country,Syria,1
+sea_area,Tasman Sea,1
+eez_single,Turkmenistan EEZ,1
+land_country,Vietnam,1
+land_country,Yemen,1

@@ -1,0 +1,673 @@
+{
+  "historical_1965_2016": {
+    "total_events": 23232,
+    "years": "1965-2016 (52 complete years)",
+    "china_province_matched": 396,
+    "country_land_matched": 4781,
+    "country_land_unmatched": 18451,
+    "top6_provinces": [
+      {
+        "province": "Xinjiang Uyghur Autonomous Region",
+        "province_short": "Xinjiang",
+        "event_count": 94,
+        "share_pct": 23.74,
+        "max_magnitude": 7.3
+      },
+      {
+        "province": "Tibet Autonomous Region",
+        "province_short": "Tibet",
+        "event_count": 70,
+        "share_pct": 17.68,
+        "max_magnitude": 7.5
+      },
+      {
+        "province": "Yunnan Province",
+        "province_short": "Yunnan",
+        "event_count": 54,
+        "share_pct": 13.64,
+        "max_magnitude": 7.7
+      },
+      {
+        "province": "Qinghai Province",
+        "province_short": "Qinghai",
+        "event_count": 48,
+        "share_pct": 12.12,
+        "max_magnitude": 7.8
+      },
+      {
+        "province": "Sichuan Province",
+        "province_short": "Sichuan",
+        "event_count": 47,
+        "share_pct": 11.87,
+        "max_magnitude": 7.9
+      },
+      {
+        "province": "Taiwan Province",
+        "province_short": "Taiwan",
+        "event_count": 42,
+        "share_pct": 10.61,
+        "max_magnitude": 7.7
+      }
+    ],
+    "top6_share_pct": 89.65,
+    "peak_china_year": 2008,
+    "peak_china_year_count": 32,
+    "location_type_counts": {
+      "eez_single": 14899,
+      "land_country": 4781,
+      "sea_area": 2258,
+      "eez_multiple": 1179,
+      "land_refined_10m": 59,
+      "boundary_review": 56
+    },
+    "top6_locations": [
+      {
+        "location_type": "eez_single",
+        "location_label": "Indonesia EEZ",
+        "event_count": 2477
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "Japan EEZ",
+        "event_count": 1524
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "United States EEZ",
+        "event_count": 1265
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "Tonga EEZ",
+        "event_count": 1177
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "Papua New Guinea EEZ",
+        "event_count": 1081
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "New Zealand EEZ",
+        "event_count": 922
+      }
+    ],
+    "top6_land_countries": [
+      {
+        "country_ne": "Indonesia",
+        "country_code_ne": "IDN",
+        "event_count": 527
+      },
+      {
+        "country_ne": "Papua New Guinea",
+        "country_code_ne": "PNG",
+        "event_count": 462
+      },
+      {
+        "country_ne": "Chile",
+        "country_code_ne": "CHL",
+        "event_count": 406
+      },
+      {
+        "country_ne": "China",
+        "country_code_ne": "CHN",
+        "event_count": 347
+      },
+      {
+        "country_ne": "Argentina",
+        "country_code_ne": "ARG",
+        "event_count": 233
+      },
+      {
+        "country_ne": "United States of America",
+        "country_code_ne": "USA",
+        "event_count": 228
+      }
+    ],
+    "global_top30_max": 9.1,
+    "global_top30_cutoff": 8.0,
+    "global_top30_excluded_tied": 10,
+    "global_top30_depth_counts": {
+      "shallow": 27,
+      "deep": 3
+    },
+    "global_top30_top5": [
+      {
+        "display_order": 1,
+        "magnitude_rank": 1,
+        "Date": "12/26/2004",
+        "Magnitude": 9.1,
+        "Depth": 30.0,
+        "location_label": "Indonesia EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 2,
+        "magnitude_rank": 1,
+        "Date": "03/11/2011",
+        "Magnitude": 9.1,
+        "Depth": 29.0,
+        "location_label": "Japan EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 3,
+        "magnitude_rank": 3,
+        "Date": "02/27/2010",
+        "Magnitude": 8.8,
+        "Depth": 22.9,
+        "location_label": "Chile EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 4,
+        "magnitude_rank": 4,
+        "Date": "02/04/1965",
+        "Magnitude": 8.7,
+        "Depth": 30.3,
+        "location_label": "United States EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 5,
+        "magnitude_rank": 5,
+        "Date": "03/28/2005",
+        "Magnitude": 8.6,
+        "Depth": 30.0,
+        "location_label": "Indonesia",
+        "location_type": "land_refined_10m"
+      }
+    ],
+    "china_top30_max": 7.9,
+    "china_top30_cutoff": 6.7,
+    "china_top30_excluded_tied": 0,
+    "china_top30_depth_counts": {
+      "shallow": 28,
+      "deep": 2
+    },
+    "china_top30_province_counts": {
+      "Xinjiang Uyghur Autonomous Region": 6,
+      "Sichuan Province": 5,
+      "Yunnan Province": 5,
+      "Tibet Autonomous Region": 4,
+      "Hebei Province": 3,
+      "Qinghai Province": 2,
+      "Taiwan Province": 2,
+      "Heilongjiang Province": 1,
+      "Jilin Province": 1,
+      "Liaoning Province": 1
+    },
+    "china_top30_top5": [
+      {
+        "display_order": 1,
+        "magnitude_rank": 1,
+        "Date": "05/12/2008",
+        "Magnitude": 7.9,
+        "Depth": 19.0,
+        "province": "Sichuan Province"
+      },
+      {
+        "display_order": 2,
+        "magnitude_rank": 2,
+        "Date": "11/14/2001",
+        "Magnitude": 7.8,
+        "Depth": 10.0,
+        "province": "Qinghai Province"
+      },
+      {
+        "display_order": 3,
+        "magnitude_rank": 3,
+        "Date": "11/06/1988",
+        "Magnitude": 7.7,
+        "Depth": 17.8,
+        "province": "Yunnan Province"
+      },
+      {
+        "display_order": 4,
+        "magnitude_rank": 3,
+        "Date": "09/20/1999",
+        "Magnitude": 7.7,
+        "Depth": 33.0,
+        "province": "Taiwan Province"
+      },
+      {
+        "display_order": 5,
+        "magnitude_rank": 5,
+        "Date": "07/27/1976",
+        "Magnitude": 7.5,
+        "Depth": 23.0,
+        "province": "Hebei Province"
+      }
+    ],
+    "boundary_sensitivity": {
+      "geoBoundaries_count": 396,
+      "natural_earth_china_scope_count": 388,
+      "intersection_count": 386,
+      "total_differences": 12,
+      "by_difference_type": {
+        "in_geoBoundaries_only_other_NE_country": 9,
+        "in_NE_China_scope_only_no_province": 2,
+        "in_geoBoundaries_only_NE_unmatched": 1
+      }
+    }
+  },
+  "latest_1965_2026": {
+    "catalog": "Latest USGS ComCat catalog (1965-2026, through download cutoff)",
+    "cutoff_utc": "2026-11-18T06:38:21Z",
+    "cutoff_beijing": "2026-11-18 14:38:21 Asia/Shanghai",
+    "total_events": 28983,
+    "complete_years": "1965-2025 (61 years)",
+    "complete_years_events": 28558,
+    "partial_year": 2026,
+    "partial_year_events": 425,
+    "china_province_matched_events": 488,
+    "china_province_complete_years_events": 480,
+    "china_province_partial_2026_events": 8,
+    "country_land_matched_events": 5810,
+    "country_land_unmatched_events": 23173,
+    "location_type_counts": {
+      "eez_single": 18482,
+      "land_country": 5810,
+      "sea_area": 2982,
+      "eez_multiple": 1570,
+      "land_refined_10m": 71,
+      "boundary_review": 68
+    },
+    "global_top30_max_mag": 9.1,
+    "global_top30_cutoff_mag": 8.1,
+    "global_top30_excluded_tied": 3,
+    "china_top30_max_mag": 7.9,
+    "china_top30_cutoff_mag": 6.8,
+    "china_top30_excluded_tied": 1,
+    "boundary_sensitivity": {
+      "geoBoundaries_count": 488,
+      "natural_earth_china_scope_count": 478,
+      "intersection_count": 474,
+      "total_differences": 18,
+      "by_difference_type": {
+        "in_geoBoundaries_only_other_NE_country": 12,
+        "in_NE_China_scope_only_no_province": 4,
+        "in_geoBoundaries_only_NE_unmatched": 2
+      }
+    },
+    "top6_provinces": [
+      {
+        "province": "Xinjiang Uyghur Autonomous Region",
+        "province_short": "Xinjiang",
+        "event_count": 110,
+        "complete_years_count": 110,
+        "partial_year_2026_count": 0,
+        "share_pct": 22.54,
+        "max_magnitude": 7.3
+      },
+      {
+        "province": "Tibet Autonomous Region",
+        "province_short": "Tibet",
+        "event_count": 89,
+        "complete_years_count": 87,
+        "partial_year_2026_count": 2,
+        "share_pct": 18.24,
+        "max_magnitude": 7.5
+      },
+      {
+        "province": "Qinghai Province",
+        "province_short": "Qinghai",
+        "event_count": 63,
+        "complete_years_count": 59,
+        "partial_year_2026_count": 4,
+        "share_pct": 12.91,
+        "max_magnitude": 7.8
+      },
+      {
+        "province": "Sichuan Province",
+        "province_short": "Sichuan",
+        "event_count": 62,
+        "complete_years_count": 61,
+        "partial_year_2026_count": 1,
+        "share_pct": 12.7,
+        "max_magnitude": 7.9
+      },
+      {
+        "province": "Yunnan Province",
+        "province_short": "Yunnan",
+        "event_count": 62,
+        "complete_years_count": 62,
+        "partial_year_2026_count": 0,
+        "share_pct": 12.7,
+        "max_magnitude": 7.7
+      },
+      {
+        "province": "Taiwan Province",
+        "province_short": "Taiwan",
+        "event_count": 53,
+        "complete_years_count": 53,
+        "partial_year_2026_count": 0,
+        "share_pct": 10.86,
+        "max_magnitude": 7.7
+      }
+    ],
+    "top6_share_pct": 89.96,
+    "peak_china_year": 2008,
+    "peak_china_year_count": 32,
+    "top6_locations": [
+      {
+        "location_type": "eez_single",
+        "location_label": "Indonesia EEZ",
+        "event_count": 2985
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "Japan EEZ",
+        "event_count": 1900
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "United States EEZ",
+        "event_count": 1595
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "Tonga EEZ",
+        "event_count": 1457
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "Papua New Guinea EEZ",
+        "event_count": 1269
+      },
+      {
+        "location_type": "eez_single",
+        "location_label": "New Zealand EEZ",
+        "event_count": 1184
+      }
+    ],
+    "top6_land_countries": [
+      {
+        "country_ne": "Indonesia",
+        "country_code_ne": "IDN",
+        "event_count": 650
+      },
+      {
+        "country_ne": "Papua New Guinea",
+        "country_code_ne": "PNG",
+        "event_count": 582
+      },
+      {
+        "country_ne": "Chile",
+        "country_code_ne": "CHL",
+        "event_count": 476
+      },
+      {
+        "country_ne": "China",
+        "country_code_ne": "CHN",
+        "event_count": 426
+      },
+      {
+        "country_ne": "Peru",
+        "country_code_ne": "PER",
+        "event_count": 287
+      },
+      {
+        "country_ne": "Argentina",
+        "country_code_ne": "ARG",
+        "event_count": 281
+      }
+    ],
+    "global_top30_depth_counts": {
+      "shallow": 27,
+      "deep": 3
+    },
+    "global_top30_top5": [
+      {
+        "display_order": 1,
+        "magnitude_rank": 1,
+        "Date": "12/26/2004",
+        "Magnitude": 9.1,
+        "Depth": 30.0,
+        "location_label": "Indonesia EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 2,
+        "magnitude_rank": 1,
+        "Date": "03/11/2011",
+        "Magnitude": 9.1,
+        "Depth": 29.0,
+        "location_label": "Japan EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 3,
+        "magnitude_rank": 3,
+        "Date": "02/27/2010",
+        "Magnitude": 8.8,
+        "Depth": 22.9,
+        "location_label": "Chile EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 4,
+        "magnitude_rank": 3,
+        "Date": "07/29/2025",
+        "Magnitude": 8.8,
+        "Depth": 35.0,
+        "location_label": "Russia EEZ",
+        "location_type": "eez_single"
+      },
+      {
+        "display_order": 5,
+        "magnitude_rank": 5,
+        "Date": "02/04/1965",
+        "Magnitude": 8.7,
+        "Depth": 30.3,
+        "location_label": "United States EEZ",
+        "location_type": "eez_single"
+      }
+    ],
+    "global_top30_new_2025_2026": [
+      {
+        "display_order": 4,
+        "magnitude_rank": 3,
+        "Date": "07/29/2025",
+        "Magnitude": 8.8,
+        "Depth": 35.0,
+        "location_label": "Russia EEZ",
+        "place": "2025 Kamchatka Peninsula, Russia Earthquake"
+      }
+    ],
+    "china_top30_depth_counts": {
+      "shallow": 28,
+      "deep": 2
+    },
+    "china_top30_province_counts": {
+      "Xinjiang Uyghur Autonomous Region": 6,
+      "Yunnan Province": 5,
+      "Tibet Autonomous Region": 4,
+      "Sichuan Province": 3,
+      "Qinghai Province": 3,
+      "Taiwan Province": 3,
+      "Hebei Province": 3,
+      "Heilongjiang Province": 1,
+      "Jilin Province": 1,
+      "Liaoning Province": 1
+    },
+    "china_top30_top5": [
+      {
+        "display_order": 1,
+        "magnitude_rank": 1,
+        "Date": "05/12/2008",
+        "Magnitude": 7.9,
+        "Depth": 19.0,
+        "province": "Sichuan Province"
+      },
+      {
+        "display_order": 2,
+        "magnitude_rank": 2,
+        "Date": "11/14/2001",
+        "Magnitude": 7.8,
+        "Depth": 10.0,
+        "province": "Qinghai Province"
+      },
+      {
+        "display_order": 3,
+        "magnitude_rank": 3,
+        "Date": "11/06/1988",
+        "Magnitude": 7.7,
+        "Depth": 17.8,
+        "province": "Yunnan Province"
+      },
+      {
+        "display_order": 4,
+        "magnitude_rank": 3,
+        "Date": "09/20/1999",
+        "Magnitude": 7.7,
+        "Depth": 33.0,
+        "province": "Taiwan Province"
+      },
+      {
+        "display_order": 5,
+        "magnitude_rank": 5,
+        "Date": "07/27/1976",
+        "Magnitude": 7.5,
+        "Depth": 23.0,
+        "province": "Hebei Province"
+      }
+    ],
+    "china_top30_new_2025_2026": [
+      {
+        "display_order": 16,
+        "magnitude_rank": 14,
+        "Date": "01/07/2025",
+        "Magnitude": 7.1,
+        "Depth": 10.0,
+        "province": "Tibet Autonomous Region",
+        "place": "2025 Southern Tibetan Plateau Earthquake",
+        "is_partial_year": false
+      },
+      {
+        "display_order": 21,
+        "magnitude_rank": 17,
+        "Date": "10/22/2026",
+        "Magnitude": 7.0,
+        "Depth": 18.0,
+        "province": "Tibet Autonomous Region",
+        "place": "189 km ENE of Nagqu, China",
+        "is_partial_year": true
+      }
+    ],
+    "china_2025_2026_counts_by_year": {
+      "2025": 7,
+      "2026": 8
+    },
+    "china_2026_events": [
+      {
+        "Date": "10/22/2026",
+        "Magnitude": 7.0,
+        "Depth": 18.0,
+        "province": "Tibet Autonomous Region",
+        "place": "189 km ENE of Nagqu, China"
+      },
+      {
+        "Date": "06/16/2026",
+        "Magnitude": 6.3,
+        "Depth": 10.0,
+        "province": "Qinghai Province",
+        "place": "262 km SSE of Dunhuang, China"
+      },
+      {
+        "Date": "10/25/2026",
+        "Magnitude": 5.9,
+        "Depth": 7.0,
+        "province": "Tibet Autonomous Region",
+        "place": "214 km ENE of Nagqu, China"
+      },
+      {
+        "Date": "07/28/2026",
+        "Magnitude": 5.8,
+        "Depth": 10.0,
+        "province": "Qinghai Province",
+        "place": "193 km NW of Oula Xiuma, China"
+      },
+      {
+        "Date": "07/28/2026",
+        "Magnitude": 5.7,
+        "Depth": 10.0,
+        "province": "Qinghai Province",
+        "place": "193 km NW of Oula Xiuma, China"
+      },
+      {
+        "Date": "08/18/2026",
+        "Magnitude": 5.6,
+        "Depth": 6.0,
+        "province": "Qinghai Province",
+        "place": "269 km SSE of Dunhuang, China"
+      },
+      {
+        "Date": "01/26/2026",
+        "Magnitude": 5.5,
+        "Depth": 10.0,
+        "province": "Gansu Province",
+        "place": "9 km SE of Dianga, China"
+      },
+      {
+        "Date": "09/03/2026",
+        "Magnitude": 5.5,
+        "Depth": 10.0,
+        "province": "Sichuan Province",
+        "place": "17 km WNW of Jiangyou, China"
+      }
+    ]
+  },
+  "overlap_1965_2016": {
+    "global_historical": 23232,
+    "global_latest_overlap": 24444,
+    "global_diff": 1212,
+    "china_historical": 396,
+    "china_latest_overlap": 427,
+    "china_diff": 31,
+    "decade_breakdown": [
+      {
+        "decade": 1960,
+        "historical_1965_2016": 1452,
+        "latest_overlap_1965_2016": 2328,
+        "latest_iscgem_in_overlap": 2308,
+        "difference_latest_minus_hist": 876
+      },
+      {
+        "decade": 1970,
+        "historical_1965_2016": 3871,
+        "latest_overlap_1965_2016": 4273,
+        "latest_iscgem_in_overlap": 1526,
+        "difference_latest_minus_hist": 402
+      },
+      {
+        "decade": 1980,
+        "historical_1965_2016": 4292,
+        "latest_overlap_1965_2016": 4261,
+        "latest_iscgem_in_overlap": 15,
+        "difference_latest_minus_hist": -31
+      },
+      {
+        "decade": 1990,
+        "historical_1965_2016": 4874,
+        "latest_overlap_1965_2016": 4848,
+        "latest_iscgem_in_overlap": 1,
+        "difference_latest_minus_hist": -26
+      },
+      {
+        "decade": 2000,
+        "historical_1965_2016": 5170,
+        "latest_overlap_1965_2016": 5160,
+        "latest_iscgem_in_overlap": 4,
+        "difference_latest_minus_hist": -10
+      },
+      {
+        "decade": 2010,
+        "historical_1965_2016": 3573,
+        "latest_overlap_1965_2016": 3574,
+        "latest_iscgem_in_overlap": 3,
+        "difference_latest_minus_hist": 1
+      }
+    ]
+  }
+}
